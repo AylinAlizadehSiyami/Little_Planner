@@ -12,13 +12,22 @@ A lightweight, beautiful daily planner built with Python and Tkinter.
 
 ## 📸 Screenshots
 
-| Home | Timer | Today |
-|------|-------|-------|
-| ![Home](image/screenshot-home.png) | ![Timer](image/screenshot-timer.png) | ![Today](image/screenshot-today.png) |
+| Home |
+|------|
+| ![Home](image/screenshot-home.png) |
+|Timer |
+|------|
+| ![Timer](image/screenshot-timer.png) |
+| Today |
+|-------|
+| ![Today](image/screenshot-today.png) |
 
-| To-Do | Themes |
-|-------|--------|
-| ![To-Do](image/screenshot-todo.png) | ![Themes](image/screenshot-themes.png) |
+| To-Do |
+|-------|
+| ![To-Do](image/screenshot-todo.png) |
+| Themes |
+|--------|
+| ![Themes](image/screenshot-themes.png) |
 
 ## 🚀 Installation
 
