@@ -10,25 +10,6 @@ A lightweight, beautiful daily planner built with Python and Tkinter.
 - ✅ **To-Do** — Task management with categories & time slots
 - 🎨 **Themes** — 4 beautiful themes (Light/Dark Pink/Blue)
 
-## 📸 Screenshots
-
-| Home |
-|------|
-| ![Home](image/screenshot-home.png) |
-|Timer |
-|------|
-| ![Timer](image/screenshot-timer.png) |
-| Today |
-|-------|
-| ![Today](image/screenshot-today.png) |
-
-| To-Do |
-|-------|
-| ![To-Do](image/screenshot-todo.png) |
-| Themes |
-|--------|
-| ![Themes](image/screenshot-themes.png) |
-
 ## 🚀 Installation
 
 ```bash
