@@ -2,8 +2,6 @@
 
 A lightweight, beautiful daily planner built with Python and Tkinter.
 
-![Little Planner](image/logo.png)
-
 ## ✨ Features
 
 - 🏠 **Home** — Quick overview of today's schedule with live clock
@@ -16,11 +14,11 @@ A lightweight, beautiful daily planner built with Python and Tkinter.
 
 | Home | Timer | Today |
 |------|-------|-------|
-| ![Home](image/home_dog.png) | ![Timer](image/dog1.png) | ![Today](image/dog2.png) |
+| ![Home](image/screenshot-home.png) | ![Timer](image/screenshot-timer.png) | ![Today](image/screenshot-today.png) |
 
 | To-Do | Themes |
 |-------|--------|
-| ![To-Do](image/dog1.png) | ![Themes](image/dog2.png) |
+| ![To-Do](image/screenshot-todo.png) | ![Themes](image/screenshot-themes.png) |
 
 ## 🚀 Installation
 
@@ -90,5 +88,3 @@ MIT License — see [LICENSE](LICENSE) for details.
 ---
 
 **Built with ❤️ using Python & Tkinter**  
-*Bachelor's Computer Engineering Project — Azad University*  
-*Student: Aylin Alizadeh | Professor: Dr. Noori*
